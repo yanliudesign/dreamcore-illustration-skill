@@ -1,0 +1,28 @@
+{
+  "schema_version":"2.0",
+  "default":"morning-pink-blue",
+  "family_grammar":{
+    "substrate":{"roles":["light"],"target_percent":[35,55],"purpose":"warm breathing field"},
+    "spatial_color":{"roles":["field","secondary"],"target_percent":[25,40],"purpose":"changeable scene identity"},
+    "memory_color":{"roles":["primary"],"target_percent":[5,15],"purpose":"shell-pink or coral recognition trace; present but not always dominant"},
+    "dark_anchor":{"roles":["dark"],"target_percent":[5,12],"purpose":"scale, typography, silhouette, and visual landing point"},
+    "ritual_accent":{"roles":["accent"],"target_percent":[1,4],"purpose":"antique gold, vermilion, wine red, or cool silver used sparingly"}
+  },
+  "continuity_rules":[
+    "Preserve warm light substrate, a small pink/coral memory trace, and one deep anchor across the family.",
+    "Change the spatial field color by subject so the system does not become uniformly pink or feminine-coded.",
+    "Use role continuity rather than identical hex values across unrelated applications.",
+    "Within one campaign series, keep role assignments stable and vary ratios only within the target ranges."
+  ],
+  "items":[
+    {"id":"morning-pink-blue","roles":{"field":"#82A9C7","light":"#F5E8DF","primary":"#E9A7A8","secondary":"#B8C9D5","dark":"#073F3C","accent":"#C69754"}},
+    {"id":"forest-dawn","roles":{"field":"#A8C2C4","light":"#F1E7DA","primary":"#D9958E","secondary":"#738D7D","dark":"#123C35","accent":"#B5774E"}},
+    {"id":"ceremonial-cobalt","roles":{"field":"#1D5B82","light":"#EFE7D8","primary":"#D89698","secondary":"#9DB7CA","dark":"#063933","accent":"#B99552"}},
+    {"id":"quiet-sea","roles":{"field":"#A7C8D5","light":"#F2EDE4","primary":"#E6AAA6","secondary":"#567F9D","dark":"#173F45","accent":"#C35F4B"}},
+    {"id":"night-aubergine","roles":{"field":"#495976","light":"#EFE1DE","primary":"#C98792","secondary":"#7687A4","dark":"#1B2930","accent":"#B79A60"}},
+    {"id":"product-neutral","roles":{"field":"#D9E2DF","light":"#F4EEE5","primary":"#D9A39C","secondary":"#7E9AA5","dark":"#213E3A","accent":"#AD8652"}},
+    {"id":"mineral-gray-blue","roles":{"field":"#718A9C","light":"#F0E9DF","primary":"#D79A98","secondary":"#AAB8C0","dark":"#263B44","accent":"#7E2F3D"}},
+    {"id":"wine-dusk","roles":{"field":"#2D3858","light":"#F1E8DB","primary":"#C98991","secondary":"#6E3346","dark":"#18232D","accent":"#B69356"}},
+    {"id":"moss-mist","roles":{"field":"#667F74","light":"#F1E9DC","primary":"#D58E87","secondary":"#91A7A0","dark":"#173B35","accent":"#8A3340"}}
+  ]
+}
