@@ -1,0 +1,16 @@
+{
+  "schema_version":"1.0",
+  "default":"edge-encounter",
+  "items":[
+    {"id":"axial-pilgrimage","geometry":"route recedes toward one impossible destination","release_zone":"upper or lateral sky","ratios":["2:3","3:4","4:5","16:9"]},
+    {"id":"threshold-within-threshold","geometry":"one or two nested frames reveal the scene","release_zone":"frame edge or calm interior plane","ratios":["2:3","3:4","16:9"]},
+    {"id":"low-horizon","geometry":"land or water stays in the bottom quarter","release_zone":"enormous sky","ratios":["3:4","4:5","16:9"]},
+    {"id":"edge-encounter","geometry":"colossal crop at one edge, small anchor opposite","release_zone":"central breathing field","ratios":["3:4","4:5","16:9"]},
+    {"id":"mirror-inversion","geometry":"one horizon and one coherent reflection","release_zone":"upper field or quiet reflection","ratios":["3:4","4:5","16:9"]},
+    {"id":"overhead-cartography","geometry":"top-down ritual map with tiny figures as marks","release_zone":"quiet corner or margin","ratios":["1:1","4:5","16:9"]},
+    {"id":"diagonal-passage","geometry":"one route crosses the frame on a strong diagonal","release_zone":"counterbalancing open field","ratios":["3:4","4:5","16:9"]},
+    {"id":"oculus","geometry":"circular aperture frames the world","release_zone":"outside the circle or within calm sky","ratios":["1:1","2:3","3:4"]},
+    {"id":"iconic-stage","geometry":"frontal shallow tableau with restrained symmetry","release_zone":"upper band or outer margin","ratios":["1:1","2:3","3:4","4:5"]},
+    {"id":"paired-memory","geometry":"two unequal panels separated by a clean bone-white rule","release_zone":"divider or quiet panel field","ratios":["2:3","3:4","4:5"]}
+  ]
+}
