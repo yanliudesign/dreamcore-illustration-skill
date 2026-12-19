@@ -1,0 +1,18 @@
+{
+  "schema_version":"1.0",
+  "activation":"explicit_request_only",
+  "default":"standalone-raster",
+  "items":[
+    {"id":"standalone-raster","applications":["poetic-poster","identity-portrait"],"final_artifacts":["production prompt","finished raster","recipe note"],"native_requirements":["requested ratio","no accidental text"]},
+    {"id":"editable-cover","applications":["narrative-cover"],"final_artifacts":["new purpose-built title-safe artwork","editable cover layout","preview export"],"native_requirements":["explicit editable-format request","exact supplied title","editable typography","trim-safe hierarchy"]},
+    {"id":"editorial-package","applications":["editorial-hero"],"final_artifacts":["new purpose-built master artwork","desktop crop","mobile crop","copy-safe map"],"native_requirements":["explicit multi-format request","headline release zone","responsive focal point"]},
+    {"id":"event-system","applications":["event-poster"],"final_artifacts":["new purpose-built key art","editable information poster","requested adaptation"],"native_requirements":["explicit editable or package request","all supplied facts exact","readable information hierarchy"]},
+    {"id":"campaign-package","applications":["product-key-art"],"final_artifacts":["new recognizable product key art","editable copy layout","requested channel crop"],"native_requirements":["explicit campaign-package request","label fidelity","claim-safe text"]},
+    {"id":"material-family","applications":["campaign-materials"],"final_artifacts":["purpose-built key visual","separately recomposed requested formats","format and safe-zone manifest"],"native_requirements":["explicit multi-material request","stable visual spine","format-specific hierarchy","no mechanical master crop"]},
+    {"id":"packaging-system","applications":["product-packaging"],"final_artifacts":["front-panel concept","secondary-panel continuation","panel and information-zone map","requested mockup or flat artwork"],"native_requirements":["concept label unless production dimensions are supplied","recognizable product category","exact supplied brand and product text","protected seams folds barcode and legal zones","no invented claims or regulatory copy"]},
+    {"id":"spatial-presentation","applications":["spatial-concept"],"final_artifacts":["new spatial concept image","annotated concept sheet or slide","material and circulation notes"],"native_requirements":["explicit slide or concept-sheet request","coherent entrance","usable circulation"]},
+    {"id":"series-package","applications":["social-series"],"final_artifacts":["new separate artwork per scene","optional editable shared layout system","series manifest"],"native_requirements":["explicit series request","stable spine","composition variation","no recycled unrelated images"]},
+    {"id":"responsive-component","applications":["responsive-hero"],"final_artifacts":["new purpose-built master artwork","editable live-text component","desktop and mobile previews"],"native_requirements":["explicit webpage or component request","real text container","CTA-safe region","responsive crop behavior","accessible contrast"]},
+    {"id":"executable-specification","applications":["planning-only"],"final_artifacts":["complete recipe","production prompt","layout specification"],"native_requirements":["no forced image generation"]}
+  ]
+}
