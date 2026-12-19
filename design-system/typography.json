@@ -1,0 +1,69 @@
+{
+  "schema_version":"2.0",
+  "default_pairing":"neutral-bilingual",
+  "default_layout_strategy":"threshold-bridge",
+  "families":[
+    {"id":"cjk-serif","scripts":["Hans","Hant"],"fallbacks":["Source Han Serif SC","Noto Serif CJK SC","Source Han Serif TC","Noto Serif CJK TC"],"role":"Chinese display titles, literary inscriptions, premium packaging names"},
+    {"id":"cjk-sans","scripts":["Hans","Hant"],"fallbacks":["Source Han Sans SC","Noto Sans CJK SC","Source Han Sans TC","Noto Sans CJK TC"],"role":"Chinese functional copy, neutral titles, packaging information, wayfinding"},
+    {"id":"cjk-handwritten","scripts":["Hans"],"fallbacks":["LXGW WenKai","restrained Kaiti-style substitute"],"role":"one short remembered phrase or intimate annotation only"},
+    {"id":"latin-oldstyle","scripts":["Latn"],"fallbacks":["Spectral","Cormorant Garamond","EB Garamond"],"role":"literary or ceremonial English display"},
+    {"id":"latin-didone","scripts":["Latn"],"fallbacks":["Bodoni Moda","Cormorant Infant","restrained Didone substitute"],"role":"one elegant uncanny English word or short title"},
+    {"id":"latin-grotesk","scripts":["Latn"],"fallbacks":["Space Grotesk","Jost","Inter"],"role":"neutral English titles, subtitles, brand and interface support"},
+    {"id":"latin-condensed","scripts":["Latn"],"fallbacks":["Barlow Condensed","Archivo Narrow"],"role":"architectural display, edge captions, packaging variants, wayfinding"},
+    {"id":"latin-mono","scripts":["Latn","digits"],"fallbacks":["IBM Plex Mono","Space Mono","Noto Sans Mono"],"role":"dates, coordinates, batches, catalog marks, factual metadata"}
+  ],
+  "pairings":[
+    {"id":"neutral-bilingual","primary":"cjk-sans","support":"latin-grotesk","best_for":["general","brand","product","social","technology"],"character":"calm, contemporary, gender-neutral","hierarchy":"Chinese and English may alternate as display; use the other as quiet support"},
+    {"id":"literary-bilingual","primary":"cjk-serif","support":"latin-oldstyle","best_for":["editorial","book","tea","cultural poster"],"character":"literary, spacious, quietly mythic","hierarchy":"Chinese title leads; English translation is smaller with wider tracking"},
+    {"id":"ceremonial-bilingual","primary":"cjk-serif","support":"latin-didone","best_for":["exhibition","luxury product","cover","ritual"],"character":"formal, uncanny, high contrast","hierarchy":"one short title only; avoid long body copy in either display face"},
+    {"id":"architectural-bilingual","primary":"cjk-sans","support":"latin-condensed","best_for":["architecture","hospitality","poster","wayfinding","neutral packaging"],"character":"structural, directional, modern","hierarchy":"Chinese stays optically square; condensed English creates vertical or edge tension"},
+    {"id":"archival-bilingual","primary":"cjk-sans","support":"latin-mono","best_for":["essay","archive","event facts","edition system","technical product"],"character":"observational, factual, precise","hierarchy":"Chinese carries meaning; mono English and numerals carry metadata only"},
+    {"id":"memory-bilingual","primary":"cjk-handwritten","support":"latin-grotesk","best_for":["memory","place","hospitality","seasonal note"],"character":"human, intimate, restrained","hierarchy":"handwritten Chinese is one short fragment; English support remains geometric and small"},
+    {"id":"packaging-bilingual","primary":"cjk-serif","support":"latin-condensed","best_for":["tea packaging","food packaging","fragrance","shelf system"],"character":"premium, distinctive, shelf-legible","hierarchy":"Chinese product name leads; condensed English names the category or variant; functional Chinese copy uses a licensed CJK sans when production legibility requires it"}
+  ],
+  "application_defaults":{
+    "poetic-poster":"literary-bilingual",
+    "editorial-hero":"archival-bilingual",
+    "narrative-cover":"ceremonial-bilingual",
+    "event-poster":"architectural-bilingual",
+    "product-key-art":"neutral-bilingual",
+    "campaign-materials":"neutral-bilingual",
+    "product-packaging":"packaging-bilingual",
+    "spatial-concept":"architectural-bilingual",
+    "identity-portrait":"literary-bilingual",
+    "social-series":"neutral-bilingual",
+    "responsive-hero":"neutral-bilingual",
+    "planning-only":"neutral-bilingual"
+  },
+  "bilingual_rules":{
+    "max_families":2,
+    "max_display_sizes":3,
+    "max_title_lines":2,
+    "default_language_priority":"user supplied language order",
+    "english_to_chinese_display_scale":[0.42,0.72],
+    "english_tracking":"wider than Chinese when used as translation or metadata",
+    "chinese_tracking":"optical; never imitate Latin all-caps spacing",
+    "mixed_line_policy":"avoid alternating Chinese and English word by word; use separate lines, columns, or edge labels",
+    "vertical_policy":"vertical Chinese is allowed for short titles; rotate Latin as a whole rather than stacking letters unless the user requests experimental typography",
+    "body_copy_policy":"prioritize CJK sans for small mandatory packaging or event information even when the display title uses CJK serif",
+    "exact_text_policy":"preserve script, punctuation, capitalization, and line order exactly"
+  },
+  "layout_strategies":[
+    {"id":"threshold-bridge","behavior":"title crosses a doorway, horizon, panel boundary, or material transition while remaining optically continuous","best_for":["poster","cover","hospitality","packaging front"],"guardrail":"keep the key noun fully readable on one stable tonal field"},
+    {"id":"foreground-occlusion","behavior":"a restrained cloud edge, column, leaf, rock, vessel, or product overlaps a small part of the display title to create depth","best_for":["poster","editorial hero","product key art"],"guardrail":"occlude no more than about 8 percent of essential letterforms and never hide dates, prices, ingredients, or legal copy"},
+    {"id":"architectural-inlay","behavior":"type occupies a lintel, stair riser, facade band, window plane, label panel, or structural grid as if it belongs to the place","best_for":["architecture","hospitality","wayfinding","packaging"],"guardrail":"use perspective alignment without bending or distorting glyph anatomy"},
+    {"id":"contour-companion","behavior":"a title or short phrase follows beside a shoreline, cloud bank, road, hair flow, or mountain contour","best_for":["poetic poster","social series","editorial"],"guardrail":"keep the baseline calm; do not warp individual glyphs or turn copy into a decorative wave"},
+    {"id":"scale-interruption","behavior":"a monumental word is cropped by the frame and interrupted by one small scale anchor or impossible form","best_for":["event poster","campaign","cover"],"guardrail":"retain enough complete characters to read the exact title immediately"},
+    {"id":"reflection-echo","behavior":"primary type remains crisp above the horizon while a partial echo, shadow, or reflection enters water or polished material","best_for":["hospitality","product","cover"],"guardrail":"the reflected layer is optional atmosphere, never the only readable instance"},
+    {"id":"edge-annotation","behavior":"compact bilingual facts attach to a border, route line, object edge, or panel seam while the title remains spatially independent","best_for":["editorial","event facts","technical product","packaging side panel"],"guardrail":"keep mandatory copy off folds, trim risk, complex texture, and moving focal silhouettes"}
+  ],
+  "integration_rules":{
+    "default_depth":"one foreground overlap plus one readable text plane",
+    "contrast":"maintain strong figure-ground contrast at the actual viewing size",
+    "copy_priority":"display titles may participate in depth; functional and legal copy stays unobstructed",
+    "bilingual_relation":"Chinese and English may occupy related but distinct spatial planes; do not fuse scripts into one illegible shape",
+    "image_generation":"for exact or mandatory wording, reserve the interaction geometry in the artwork and composite live text afterward",
+    "avoid":"floating text unrelated to scene geometry, random scatter, excessive masking, letter-by-letter weaving, and type that competes with the dominant impossibility"
+  },
+  "constraints":{"forbid_effects":["bevel","chrome","glow","heavy shadow","engraved hatching","distressed ink"],"avoid":["generic luxury letterspacing","fake calligraphy","English used as meaningless decoration","three equal display voices","tiny high-contrast serif body copy"]}
+}
