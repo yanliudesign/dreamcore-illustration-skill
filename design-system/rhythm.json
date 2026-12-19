@@ -1,0 +1,9 @@
+{
+  "schema_version":"1.0",
+  "default":"hushed",
+  "items":[
+    {"id":"hushed","negative_space_percent":[45,70],"focal_events":1,"scale_anchor_percent":[1,6],"information_density":"low","cadence":"one monumental pause, one small witness"},
+    {"id":"balanced","negative_space_percent":[30,55],"focal_events":1,"scale_anchor_percent":[2,9],"information_density":"medium","cadence":"image event, release zone, one factual line"},
+    {"id":"ceremonial","negative_space_percent":[25,45],"focal_events":1,"scale_anchor_percent":[2,8],"information_density":"high","cadence":"formal image hierarchy with disciplined metadata bands"}
+  ]
+}
