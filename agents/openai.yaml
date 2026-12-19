@@ -1,0 +1,4 @@
+interface:
+  display_name: "神话梦核视觉"
+  short_description: "把古典梦核视觉应用到海报、物料、包装与原创插画"
+  default_prompt: "使用 $dreamcore-illustration-skill 把我的主题转化成可用于海报、物料或包装的梦核视觉设计。"
