@@ -1,0 +1,16 @@
+{
+  "schema_version":"1.0",
+  "default":"scale-rupture",
+  "items":[
+    {"id":"scale-rupture","description":"One familiar form becomes landscape-scale while one small witness preserves measure.","best_for":["awe","identity","product"],"avoid":["multiple competing giants"]},
+    {"id":"impossible-threshold","description":"A doorway, window, shelf gap, arch, or cave opens into an incompatible place or time.","best_for":["places","memory","hospitality"],"avoid":["maze-like nesting"]},
+    {"id":"anatomical-horizon","description":"A partial eye, face, hand, hair, or garment becomes sky, cliff, gateway, or weather.","best_for":["portrait","psychology","myth"],"avoid":["body horror"]},
+    {"id":"architectural-geology","description":"Usable architecture grows calmly from cloud, salt, snow, coral, rock, or foliage.","best_for":["architecture","travel","events"],"avoid":["random period mixing"]},
+    {"id":"mirror-inversion","description":"A reflection contains the impossible event while the visible world stays ordinary, or vice versa.","best_for":["products","places","duality"],"avoid":["more than one reflection rule"]},
+    {"id":"material-transition","description":"A subject remains recognizable while one material quietly transforms into another.","best_for":["products","food","editorial"],"avoid":["melting horror","loss of identity"]},
+    {"id":"time-overlap","description":"Two compatible moments occupy one ordered scene without becoming a collage.","best_for":["editorial","history","memory"],"avoid":["timeline infographic"]},
+    {"id":"impossible-passage","description":"A vessel, road, stair, or procession crosses a surface that should not carry it.","best_for":["journey","change","story"],"avoid":["action spectacle"]},
+    {"id":"ceremonial-distance","description":"A small observer confronts an unreachable object or threshold across a large quiet interval.","best_for":["waiting","events","contemplation"],"avoid":["empty scene without narrative verb"]},
+    {"id":"paired-memory","description":"Two restrained views reveal an echo, contradiction, or altered scale.","best_for":["covers","portraits","series"],"avoid":["ordinary before-and-after"]}
+  ]
+}
