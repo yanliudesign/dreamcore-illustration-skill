@@ -1,0 +1,11 @@
+{
+  "schema_version":"1.0",
+  "stable_fields":["material finish","emotional register","primary type family","metadata placement rule","recurring narrative verb or anchor"],
+  "variable_fields":["composition","dream mechanism","viewpoint","setting","crop","accent color","scale-anchor category","recurring-character presence"],
+  "rules":{"minimum_variable_changes_per_asset":2,"repeat_primary_composition_consecutively":false,"generate_assets_separately":true,"shared_motif_limit":2,"default_human_anchor_count":0,"character_policy":"optional; use only when a human witness materially strengthens the narrative","nonhuman_scale_anchors":["vessel","product","chair","doorway","signal light","vehicle","architectural opening"],"preserve_character_identity_when_used":true,"character_frame_height_percent":[2,6],"character_rendering":"stylized 2D editorial illustration, never photoreal"},
+  "sequence_templates":[
+    {"id":"three-beat","beats":["approach","encounter","afterimage"]},
+    {"id":"five-beat","beats":["summons","crossing","threshold","witness","return"]},
+    {"id":"carousel","beats":["cover","wide context","close anomaly","human measure","quiet release"]}
+  ]
+}
